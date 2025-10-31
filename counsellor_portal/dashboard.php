@@ -19,7 +19,7 @@ $role      = $_SESSION['role'];
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>CareBridge | Counselor Dashboard</title>
+  <title>CareBridge | Counselor </title>
   <style>
     * { margin: 0; padding: 0; box-sizing: border-box; }
     body {
